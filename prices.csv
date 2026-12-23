@@ -1,0 +1,13 @@
+provider,gpu,vram_gb,offer,usd_per_gpu_hour,read_at_utc,source
+EverXCloud,H100 SXM,80,Premium on-demand,3.42,2026-12-23T00:04Z,EverXCloud pricing.json feed
+EverXCloud,H100 PCIe,80,Premium on-demand,3.40,2026-12-23T00:04Z,EverXCloud pricing.json feed
+EverXCloud,H200 NVL,141,Premium on-demand,3.00,2026-12-23T00:04Z,EverXCloud pricing.json feed
+EverXCloud,H200,141,Premium on-demand,4.80,2026-12-23T00:04Z,EverXCloud pricing.json feed
+EverXCloud,RTX PRO 6000 Blackwell,96,Marketplace on-demand,1.77,2026-12-23T00:04Z,EverXCloud pricing.json feed
+EverXCloud,RTX PRO 6000 Blackwell,96,Premium on-demand,1.96,2026-12-23T00:04Z,EverXCloud pricing.json feed
+EverXCloud,B300 MIG 3g.135gb slice,135,Marketplace on-demand,4.62,2026-12-23T00:04Z,EverXCloud pricing.json feed
+RunPod,H100 SXM,80,on-demand,4.39,2026-12-22T23:01Z,https://www.runpod.io/pricing
+Nebius,H100 (HGX),80,on-demand,4.50,2026-12-22T23:01Z,https://nebius.com/prices
+Lambda,H100 SXM (8x),80,on-demand,4.59,2026-12-22T23:01Z,https://lambda.ai/pricing
+Lambda,H100 SXM (1x),80,on-demand,4.89,2026-12-22T23:01Z,https://lambda.ai/pricing
+CoreWeave,H100 (8-GPU instance / 8),80,on-demand,8.07,2026-12-22T23:01Z,https://www.coreweave.com/pricing
