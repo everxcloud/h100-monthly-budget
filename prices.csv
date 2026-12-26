@@ -1,6 +1,6 @@
 provider,gpu,vram_gb,offer,usd_per_gpu_hour,read_at_utc,source
 EverXCloud,H100 SXM,80,Premium on-demand,5.24,2026-12-26T09:11Z,EverXCloud pricing.json feed
-EverXCloud,H100 PCIe,80,Premium on-demand,3.96,2026-12-26T09:11Z,EverXCloud pricing.json feed
+EverXCloud,H100 PCIe,80,Premium on-demand,3.43,2026-12-26T18:34Z,EverXCloud pricing.json feed
 EverXCloud,H200 NVL,141,Premium on-demand,3.00,2026-12-26T09:11Z,EverXCloud pricing.json feed
 EverXCloud,H200,141,Premium on-demand,8.51,2026-12-26T09:11Z,EverXCloud pricing.json feed
 EverXCloud,RTX PRO 6000 Blackwell,96,Marketplace on-demand,1.29,2026-12-26T09:11Z,EverXCloud pricing.json feed

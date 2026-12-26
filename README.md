@@ -19,7 +19,7 @@ Paying for 730 hours when you use 176 multiplies the bill by four. Choosing the 
 
 | Provider | Offer | $/GPU-hour | 176 h (8 h x 22 days) | 730 h (24/7) | Read (UTC) |
 |---|---|---:|---:|---:|---|
-| EverXCloud | H100 PCIe, Premium (1-GPU server) | 3.96 | 697 | 2,891 | 2026-12-26 09:11 |
+| EverXCloud | H100 PCIe, Premium (1-GPU server) | 3.43 | 604 | 2,504 | 2026-12-26 18:34 |
 | EverXCloud | H100 SXM, Premium (1-GPU server) | 5.24 | 922 | 3,825 | 2026-12-26 09:11 |
 | RunPod | H100 SXM | 4.39 | 773 | 3,203 | 2026-12-22 23:01 |
 | Nebius | H100 (HGX) | 4.50 | 792 | 3,283 | 2026-12-22 23:01 |
@@ -67,7 +67,7 @@ Output of the second command:
 
 ```
 176 GPU-hours (1 GPU x 8.0 h x 22.0 days)
-EverXCloud  H100 PCIe                    Premium on-demand      $ 3.96/h  $      697
+EverXCloud  H100 PCIe                    Premium on-demand      $ 3.43/h  $      604
 RunPod      H100 SXM                     on-demand              $ 4.39/h  $      773
 ...
 ```
