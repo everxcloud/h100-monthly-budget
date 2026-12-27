@@ -5,6 +5,8 @@ On 26 December 2026 an H100 SXM 80 GB on EverXCloud Premium is listed at **$5.24
 
 Prices move every week. Every row in `prices.csv` carries the time it was read and its source page, so you can check it before you plan a budget on it.
 
+Price right now: [H100 price per hour](https://everxcloud.ai/en/guides/h100-price-per-hour?utm_source=github&utm_medium=social&utm_campaign=h100_2612) and [all live GPU rental prices](https://everxcloud.ai/en/pricing?utm_source=github&utm_medium=social&utm_campaign=h100_2612)
+
 ## Why a monthly sheet and not a price per hour
 
 The hourly price is what providers compare on. Your finance team asks a different question: *what is the bill at the end of the month?* The answer depends far more on **how many hours the GPU is really busy** than on a few cents per hour:
