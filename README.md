@@ -37,15 +37,15 @@ Notes on the rows:
 
 ## Do you need an H100 at all?
 
-An H100 is the default answer for "I need 80 GB and fast tensor cores". It is not always the least expensive answer for the job. Same 730 hours, other GPUs listed on EverXCloud on 30 December 2026 (14:13 UTC):
+An H100 is the default answer for "I need 80 GB and fast tensor cores". It is not always the least expensive answer for the job. Same 730 hours, other GPUs listed on EverXCloud on 30 December 2026 (21:39 UTC):
 
 | GPU | Memory | Catalogue | $/GPU-hour | 730 h | When it is the better buy |
 |---|---:|---|---:|---:|---|
-| RTX PRO 6000 Blackwell | 96 GB | Marketplace | 1.29 | 942 | Inference and fine-tuning that fit in 96 GB on one card |
-| RTX PRO 6000 Blackwell | 96 GB | Premium | 2.65 | 1,935 | Same, from a data-center partner |
+| RTX PRO 6000 Blackwell | 96 GB | Marketplace | 1.77 | 1,292 | Inference and fine-tuning that fit in 96 GB on one card |
+| RTX PRO 6000 Blackwell | 96 GB | Premium | 2.41 | 1,759 | Same, from a data-center partner |
 | H200 NVL | 141 GB | Premium | 2.75 | 2,008 | Models or KV cache that do not fit in 80 GB |
 | H200 | 141 GB | Premium | 7.80 | 5,694 | 141 GB with SXM bandwidth |
-| B300 | 288 GB | Premium (1-GPU server) | 19.79 | 14,447 | 288 GB of Blackwell Ultra on one card, for the largest models |
+| B300 | 288 GB | Premium (1-GPU server) | 13.66 | 9,972 | 288 GB of Blackwell Ultra on one card, for the largest models |
 
 The point is not that one GPU wins. It is that **memory decides first**: work out what your model needs (weights + KV cache + activations), then take the lowest-priced GPU that holds it with margin. Our [VRAM calculator](https://github.com/everxcloud/gpu-vram-calculator) does the first half.
 
