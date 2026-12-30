@@ -1,11 +1,11 @@
 # H100 monthly budget, December 2026
 
 **What an NVIDIA H100 costs per month when you rent it by the hour, from 176 hours (a working month) to 730 hours (24/7), with the price list it is built on and a 30-line calculator.**
-On 28 December 2026 an H100 SXM 80 GB on EverXCloud Premium is listed at **$6.51 per GPU-hour**, so a GPU running 24/7 for a month is **4,752 USD** and a GPU used 8 hours a day on 22 working days is **1,146 USD**. The H100 PCIe is listed at $2.97 (2,168 USD for 730 hours). The same hours at the other public on-demand prices we read on 22 December 2026 cost 3,203 to 5,888 USD.
+On 28 December 2026 an H100 SXM 80 GB on EverXCloud Premium is listed at **$6.51 per GPU-hour**, so a GPU running 24/7 for a month is **4,752 USD** and a GPU used 8 hours a day on 22 working days is **1,146 USD**. The H100 PCIe is listed at $3.45 on 30 December (2,517 USD for 730 hours; it was $2.97 on 28 December). The same hours at the other public on-demand prices we read on 22 December 2026 cost 3,203 to 5,888 USD.
 
 Prices move every week. Every row in `prices.csv` carries the time it was read and its source page, so you can check it before you plan a budget on it.
 
-Price right now: [H100 price per hour](https://everxcloud.ai/en/guides/h100-price-per-hour?utm_source=github&utm_medium=social&utm_campaign=h100_2612) and [all live GPU rental prices](https://everxcloud.ai/en/pricing?utm_source=github&utm_medium=social&utm_campaign=h100_2612)
+Price right now: [H100 SXM 80GB card page](https://everxcloud.ai/en/gpu/h100-sxm-80gb?utm_source=github&utm_medium=social&utm_campaign=h100_2612) ($6.51 Premium on 30 December), [H100 PCIe card page](https://everxcloud.ai/en/gpu/h100-pcie-80gb?utm_source=github&utm_medium=social&utm_campaign=h100_2612), [H100 price per hour](https://everxcloud.ai/en/guides/h100-price-per-hour?utm_source=github&utm_medium=social&utm_campaign=h100_2612) and [all live GPU rental prices](https://everxcloud.ai/en/pricing?utm_source=github&utm_medium=social&utm_campaign=h100_2612)
 
 ## Why a monthly sheet and not a price per hour
 
@@ -21,7 +21,7 @@ Paying for 730 hours when you use 176 multiplies the bill by four. Choosing the 
 
 | Provider | Offer | $/GPU-hour | 176 h (8 h x 22 days) | 730 h (24/7) | Read (UTC) |
 |---|---|---:|---:|---:|---|
-| EverXCloud | H100 PCIe, Premium | 2.97 | 523 | 2,168 | 2026-12-28 09:25 |
+| EverXCloud | H100 PCIe, Premium | 3.45 | 607 | 2,517 | 2026-12-30 (page price) |
 | EverXCloud | H100 SXM, Premium | 6.51 | 1,146 | 4,752 | 2026-12-28 09:25 |
 | RunPod | H100 SXM | 4.39 | 773 | 3,203 | 2026-12-22 23:01 |
 | Nebius | H100 (HGX) | 4.50 | 792 | 3,283 | 2026-12-22 23:01 |
@@ -69,7 +69,7 @@ Output of the second command:
 
 ```
 176 GPU-hours (1 GPU x 8.0 h x 22.0 days)
-EverXCloud  H100 PCIe                    Premium on-demand      $ 2.97/h  $      523
+EverXCloud  H100 PCIe                    Premium on-demand      $ 3.45/h  $      607
 RunPod      H100 SXM                     on-demand              $ 4.39/h  $      773
 ...
 ```
