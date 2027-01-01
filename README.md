@@ -96,7 +96,7 @@ The 8-GPU, one-week run is 1,344 GPU-hours: 6,451 USD at $4.80 an hour (the H100
 - EverXCloud prices are read from the public price feed (the pricing.json feed of EverXCloud) on 2027-01-01 06:33 UTC. Other providers are read on their public pricing pages on 2026-12-22 23:01 UTC.
 - A price that changes after the read time is not reflected. Open the source before you commit to a budget.
 
-To try an H100 for the price of a test run: [current H100 and other GPU prices on EverXCloud](https://everxcloud.ai/en/guides/understand-gpu-rental-costs?utm_source=github&utm_medium=parasite&utm_campaign=ps-h100-prix-decembre). New accounts get $5 of free GPU credit after a card check (nothing is charged).
+To try an H100 for the price of a test run: [current H100 and other GPU prices on EverXCloud](https://everxcloud.ai/en/guides/understand-gpu-rental-costs?utm_source=github&utm_medium=parasite&utm_campaign=ps-h100-prix-decembre). New customers: top up $10, we add $5 of credit: $15 of GPU time, about 11 hours on an RTX PRO 6000 (96 GB).
 
 Zachary Astruc, EverXCloud
 
